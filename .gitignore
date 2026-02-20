@@ -1,0 +1,6 @@
+data/
+**/_pycache_/
+bark_features/
+tinyfir_custom_gru.pth
+tinyfir_float.tflite
+tinyfir_tf/
